@@ -1,0 +1,15 @@
+stages:
+  get_data:
+    cmd: python src/make_data.py --out data/raw/iris.csv
+    outs:
+      - data/raw/iris.csv
+  train:
+    cmd: python src/train.py --data data/raw/iris.csv --model models/model.pkl --params params.yaml --metrics metrics.json
+    deps:
+      - src/train.py
+      - data/raw/iris.csv
+      - params.yaml
+    outs:
+      - models/model.pkl
+    metrics:
+      - metrics.json

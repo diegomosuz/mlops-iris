@@ -30,5 +30,5 @@ stages:
       size: 38
     - path: models/model.pkl
       hash: md5
-      md5: a7df2d113488a506c57d59ccfa91870f
-      size: 1327
+      md5: cfa46466d157004e89cd0a2125ed7b08
+      size: 1375

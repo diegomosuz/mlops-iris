@@ -1,5 +1,0 @@
-[core]
-    remote = dagshub
-['remote "dagshub"']
-    url = https://dagshub.com/dmosquera/mlops-iris.dvc
-    auth = basic
